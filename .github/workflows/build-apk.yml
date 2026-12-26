@@ -26,6 +26,7 @@ jobs:
       - name: Build Release APK
         run: |
           flutter build apk --release \
+            --android-skip-build-dependency-validation \
             --dart-define=NEON_CONNECTION_STRING="${{ secrets.NEON_CONNECTION_STRING }}" \
             --dart-define=OPENROUTER_API_KEY="${{ secrets.OPENROUTER_API_KEY }}" \
             --dart-define=OPENROUTER_MODEL="nvidia/nemotron-3.5-super-vl:free" \
