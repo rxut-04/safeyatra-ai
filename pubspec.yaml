@@ -1,0 +1,43 @@
+name: smart_tourist_safety
+description: "Smart Tourist Safety Monitoring & Incident Response System using AI/ML, Blockchain, and Geo-fencing"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  get: ^4.6.6
+  get_storage: ^2.1.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  connectivity_plus: ^6.1.2
+  uuid: ^4.5.3
+  crypto: ^3.0.6
+  flutter_secure_storage: ^9.2.2
+  geolocator: ^13.0.4
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  http: ^1.2.1
+  flutter_map_cancellable_tile_provider: ^3.0.0
+  permission_handler: ^11.3.1
+  postgres: ^3.5.12
+  image_picker: ^1.0.7
+  url_launcher: ^6.2.5
+  flutter_local_notifications: ^17.2.4
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  qr_flutter: ^4.1.0
+  material_new_shapes: ^1.0.0
+  speech_to_text: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true

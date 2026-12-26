@@ -1,0 +1,41 @@
+flutter create . --platforms=android
+flutter pub get
+flutter run
+
+flutter create . --platforms=web
+flutter run -d chrome
+
+flutter create . --platforms=windows
+flutter run -d windows
+
+
+flutter build apk --release
+
+flutter analyze
+flutter build apk --release --dart-define-from-file=.env
+
+
+PS D:\AI_TOURIST> flutter analyze
+Analyzing AI_TOURIST...                                                 
+
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will
+          set the initial value for the form field. This feature was deprecated after
+          v3.33.0-1.0.pre - lib\screens\admin\control_room_screen.dart:43:17 -
+          deprecated_member_use
+warning - Unused import: 'package:latlong2/latlong.dart' -
+       lib\screens\map\safety_map_screen.dart:6:8 - unused_import
+   info - Use 'const' with the constructor to improve performance -
+          lib\screens\map\safety_map_screen.dart:237:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance -
+          lib\screens\map\safety_map_screen.dart:238:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance -
+          lib\screens\map\safety_map_screen.dart:239:23 - prefer_const_constructors
+   info - Unnecessary braces in a string interpolation -
+          lib\services\neon_db_service.dart:108:52 - unnecessary_brace_in_string_interps
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 -
+         creation_with_non_type
+
+7 issues found. (ran in 71.2s)
+PS D:\AI_TOURIST> flutter build apk --release --dart-define-from-file=.env
+[!] No Android SDK found. Try setting the ANDROID_HOME environment variable.
+PS D:\AI_TOURIST> 
